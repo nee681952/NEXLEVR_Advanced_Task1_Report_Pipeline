@@ -80,23 +80,23 @@ Completed a working Python-based sales reporting pipeline with scheduled executi
 
 ### Project Folder
 
-![Project Folder](Screenshot1.jpg)
+![Project Folder](screenshots/Screenshot1.jpg)
 
 ### Python Script
 
-![Python Script](Screenshot2.jpg)
+![Python Script](screenshots/Screenshot2.jpg)
 
 ### Successful Execution
 
-![Successful Execution](Screenshot3.jpg)
+![Successful Execution](screenshots/Screenshot3.jpg)
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](Screenshot4.jpg)
+![Power BI Dashboard](screenshots/Screenshot4.jpg)
 
 ### Task Scheduler
 
-![Task Scheduler](Screenshot2.jpg)
+![Task Scheduler](screenshots/Screenshot2.jpg)
 
 
 ## 👨‍💻 Author
