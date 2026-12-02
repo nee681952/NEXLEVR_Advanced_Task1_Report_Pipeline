@@ -1,0 +1,9 @@
+Weekly sales report generated successfully!
+Report saved to: D:\NEXLEVR_Advanced_Task1_Report_Pipeline\reports\weekly_sales_report.csv
+
+          category  total_quantity  total_revenue  total_orders
+1      Electronics              20         413000             7
+3        Furniture               7          49500             3
+4  Home Appliances               4          33000             2
+2          Fashion              10          21000             2
+0      Accessories              10           5000             1
