@@ -75,3 +75,30 @@ The current pipeline uses sample sales data stored in a CSV file. The CSV must b
 
 ## Project Status
 Completed a working Python-based sales reporting pipeline with scheduled execution and Power BI reporting.
+
+## 🖼️ Dashboard Screenshots
+
+### Project Folder
+
+![Project Folder](Screenshot1.jpg)
+
+### Python Script
+
+![Python Script](Screenshot2.jpg)
+
+### Successful Execution
+
+![Successful Execution](Screenshot3.jpg)
+
+### Power BI Dashboard
+
+![Power BI Dashboard](Screenshot4.jpg)
+
+### Task Scheduler
+
+![Task Scheduler](Screenshot2.jpg)
+
+
+## 👨‍💻 Author
+
+**Neeraj J**
